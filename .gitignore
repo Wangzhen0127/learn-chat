@@ -28,3 +28,5 @@ __MACOSX/
 .vscode/
 .idea/
 .turbo
+.cursor/
+.doc/
