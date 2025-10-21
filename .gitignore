@@ -1,0 +1,30 @@
+# Next.js
+.next
+.next/cache
+out
+dist
+coverage
+
+# Dependencies
+node_modules
+
+# Env
+.env*
+.vercel
+
+# TypeScript/Linters
+*.tsbuildinfo
+.eslintcache
+
+# Logs
+npm-debug.log*
+yarn-*.log*
+pnpm-debug.log*
+.pnpm-debug.log*
+
+# OS/Editors
+.DS_Store
+__MACOSX/
+.vscode/
+.idea/
+.turbo
